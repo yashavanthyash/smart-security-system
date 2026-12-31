@@ -20,7 +20,7 @@ This project presents an interactive web-based simulation of a Smart Security an
 
 👨‍💻 Simulation Developer
 
-Developed by: Yashavanth A M
+Build by: Yashavanth A M
 
 🏷️ Project Identity
 
