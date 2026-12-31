@@ -35,4 +35,4 @@ TEAM CR7
 To create an interactive simulation that demonstrates the working concept of a Smart Security and Detection System through web technologies. 
 ### 📸 Project Preview
 
-![Smart Security Simulation](Screenshot 2026-12-31 230018.png)
+![Smart Security Simulation](Screenshot1.png)
