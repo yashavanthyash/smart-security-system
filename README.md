@@ -36,3 +36,4 @@ To create an interactive simulation that demonstrates the working concept of a S
 ### 📸 Project Preview
 
 ![Smart Security Simulation](Screenshot1.png)
+![Smart Security Simulation](Screenshot2.png)
